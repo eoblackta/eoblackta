@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 64" width="840" height="64">
+<rect width="840" height="64" rx="10" fill="#101634"/>
+<path d="M0 32H23l6-10 8 23 9-32 8 19H73" stroke="#49f5ea" stroke-width="3" fill="none"/>
+<text x="89" y="41" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="25" fill="white">Vitalis</text>
+<text x="808" y="39" text-anchor="end" font-family="monospace" font-size="18" letter-spacing="2" fill="#49f5ea">HEALTHTECH  /  01</text></svg>
