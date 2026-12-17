@@ -1,16 +1,20 @@
 ![Personagem ao lado de uma ambulância do SAMU 192 ao pôr do sol](banner.png)
 
 <p align="center">
-  <a href="#vitalis">💠 Vitalis</a>　 ·　 <a href="#historia">🩺 Minha trajetória</a>　 ·　 <a href="#estudos">💻 Estudos</a>
+  <a href="#vitalis">💠 Vitalis</a>　 ·　 <a href="#historia">🩺 Minha trajetória</a>　 ·　 <a href="#samu">🚑 SAMU 192</a>　 ·　 <a href="#estudos">💻 Estudos</a>
 </p>
 
-Sou **acadêmico de Enfermagem**, estagiário na **Unimed** e fundador do **Vitalis**. No hospital, comecei a pensar em como a programação poderia ajudar a equipe a gastar menos tempo com tarefas repetitivas e ter mais tempo para ouvir cada paciente.
+## 👋 Olá, sou o EoBlackNéh!
+
+Moro em **Campo Grande (MS)** e curso o **7º semestre de Enfermagem na Universidade Católica Dom Bosco (UCDB)**. Já estagiei no **Hospital Regional de Mato Grosso do Sul (HRMS)** e hoje faço estágio na **Unimed**.
+
+A ambulância no meu banner representa um sonho que quero realizar. **Quero passar no concurso do SAMU 192 e trabalhar no atendimento pré-hospitalar.** Aqui no GitHub, compartilho outra parte dessa história. Sou fundador do **Vitalis**, projeto que nasceu da minha curiosidade pela programação e das necessidades que percebi na rotina hospitalar.
 
 <a id="vitalis"></a>
 
 ![Vitalis — Tecnologia em saúde](projeto.svg)
 
-Desenvolvo o **[Vitalis](https://vitalishealth.squareweb.app/)** para ajudar as no lequipes de enfermagem a acompanhar riscos e identificar quais setores precisam de atenção.
+Desenvolvo o **[Vitalis](https://vitalishealth.squareweb.app/)** para ajudar as equipes de enfermagem a acompanhar riscos e identificar quais setores precisam de atenção.
 
 ### Tela de acesso
 
@@ -44,46 +48,47 @@ Nesta tela, a **UTI (42,9%)** e o **pronto atendimento (40,0%)** aparecem na fai
 
 ![Minha trajetória](historia.svg)
 
-Desde muito cedo, meu sonho sempre esteve ligado ao universo da tecnologia, especialmente à Engenharia de Software. Sempre tive curiosidade em entender como os sistemas funcionam, como são construídos e, principalmente, como algumas linhas de código podem se transformar em soluções capazes de impactar milhares de vidas.
+### 📍 Minha vida em Campo Grande, MS
 
-Ao ingressar na área da saúde, descobri uma nova paixão, o cuidado com o próximo. Durante minha trajetória acadêmica e minhas experiências no ambiente hospitalar, comecei a enxergar oportunidades de unir esses dois mundos que tanto admiro.
+É em Campo Grande, capital de Mato Grosso do Sul, que estou construindo minha trajetória na Enfermagem. Aqui, minha rotina se divide entre a universidade, o estágio e as horas que dedico à programação. Muitas vezes, uma pergunta que surge no hospital me acompanha até em casa e vira uma ideia para o Vitalis.
 
-Vivenciar a rotina dos profissionais de saúde me permitiu compreender os desafios enfrentados diariamente pela equipe de enfermagem, desde a sobrecarga de trabalho e os processos burocráticos até a necessidade constante de garantir uma assistência segura, eficiente, individualizada e humanizada.
+Uma dessas perguntas é especialmente importante para mim. **Como ajudar quem está de plantão a encontrar, em poucos segundos, a informação que precisa?** É com essa preocupação que penso em cada tela do projeto.
 
-<details>
-<summary><strong>Meu propósito e minha visão de futuro</strong></summary>
+### 🎓 7º semestre de Enfermagem na UCDB
 
-Quero unir a Enfermagem à Engenharia de Software para desenvolver soluções tecnológicas que transformem a maneira como cuidamos das pessoas.
+Na **Universidade Católica Dom Bosco**, estou aprendendo a relacionar o conhecimento científico com o que cada pessoa me conta sobre a própria saúde. Um dos aspectos que mais me interessam na Enfermagem é aprender a ouvir o paciente, reconhecer suas preocupações e explicar o cuidado de um jeito que faça sentido para ele.
 
-Acredito que a tecnologia deve ser uma grande aliada dos profissionais de saúde, simplificando processos, reduzindo tarefas repetitivas e permitindo que a equipe de enfermagem tenha mais tempo para aquilo que considero essencial na profissão, estar presente, ouvir, acolher e cuidar.
+Neste 7º semestre, quero aprofundar meu raciocínio clínico e melhorar a forma como me comunico com pacientes, familiares e colegas. Também quero entender melhor como a equipe organiza as prioridades do plantão e compartilha informações para dar continuidade ao cuidado.
 
-Também acredito que o paciente deve ser protagonista da própria jornada de cuidado. Por isso, um dos meus principais objetivos é desenvolver sistemas que proporcionem maior autonomia, independência, segurança e participação ativa do paciente durante todo o processo de assistência.
+### 🏥 Meu estágio no HRMS
 
-Meu compromisso é construir tecnologias que aproximem profissionais e pacientes, tornando o ambiente hospitalar mais inteligente, acessível e humano.
+Estagiei no **Hospital Regional de Mato Grosso do Sul (HRMS)**. A convivência com a rotina hospitalar me fez prestar atenção em uma parte do trabalho da Enfermagem que nem sempre é visível para quem está de fora. Enquanto cuida de uma pessoa, a equipe também precisa registrar informações, acompanhar mudanças e manter os colegas a par do que aconteceu.
 
-Sonho em me tornar um profissional capaz de transitar entre a assistência de enfermagem e a engenharia de software, compreendendo tanto as necessidades clínicas quanto os desafios tecnológicos envolvidos na construção de sistemas de saúde de qualidade.
+Foi nesse contexto que comecei a pensar no tempo que tarefas repetitivas podem tirar do contato com o paciente. Essa experiência influencia minhas escolhas no Vitalis. Quando penso em um painel, por exemplo, quero que a equipe consiga perceber o que mudou e saiba onde procurar mais detalhes.
 
-Quero participar da construção de um futuro em que os profissionais de enfermagem tenham melhores condições de trabalho, os pacientes tenham mais autonomia sobre seus cuidados e as instituições de saúde disponham de ferramentas capazes de auxiliar na tomada de decisões seguras e responsáveis.
+### 🩺 Meu estágio atual na Unimed
 
-Acredito em uma tecnologia construída com empatia, responsabilidade, ética e propósito. Uma tecnologia que respeite a individualidade de cada paciente e valorize o trabalho daqueles que dedicam suas vidas a cuidar de outras pessoas.
+Hoje, como estagiário na **Unimed**, continuo aproximando o que estudo na graduação da realidade da assistência. Tenho um interesse especial pela experiência de quem recebe o cuidado. Para a equipe, uma orientação pode fazer parte da rotina. Para o paciente e sua família, pode ser a primeira vez que ouvem aqueles termos.
 
-Ainda estou construindo minha trajetória, aprendendo a cada experiência, enfrentando novos desafios e transformando ideias em projetos. Cada conhecimento adquirido na Enfermagem e cada nova habilidade desenvolvida na programação representam um passo em direção ao futuro que desejo construir.
+Quero desenvolver a capacidade de perceber quando alguém ainda tem dúvidas e encontrar outras formas de explicar. Levo essa mesma preocupação para os sistemas que desenvolvo, desde as palavras que escolho para um botão até a forma de apresentar um alerta.
 
-Meu maior sonho é que, um dia, algum sistema desenvolvido por mim possa ajudar um profissional a identificar um risco antecipadamente, proporcionar mais conforto a um paciente, facilitar uma decisão importante ou simplesmente permitir que um enfermeiro tenha alguns minutos a mais para oferecer atenção a quem precisa.
+<a id="samu"></a>
 
-Para mim, esse será um dos maiores significados de sucesso profissional.
+### 🚑 Meu sonho de passar no concurso do SAMU 192
 
-</details>
+Meu sonho é ser aprovado no concurso do **Serviço de Atendimento Móvel de Urgência (SAMU 192)** e atuar como enfermeiro no atendimento pré-hospitalar. O que me atrai nessa área é a possibilidade de chegar até alguém em um momento de grande vulnerabilidade e fazer parte da equipe que vai prestar os primeiros cuidados.
+
+Penso muito em como eu gostaria de agir nesse momento. Quero ter preparo técnico para avaliar a situação, tranquilidade para me comunicar com a equipe e sensibilidade para acolher quem está assustado. Às vezes, a pessoa que acompanha o paciente também precisa que alguém explique o que está acontecendo.
+
+É por isso que escolhi essa imagem para abrir meu perfil. Quando olho para a ambulância, lembro do profissional que quero me tornar e do que ainda quero aprender até chegar lá.
 
 <a id="estudos"></a>
 
 ![O que estou estudando](estudos.svg)
 
-Estou em constante aprendizado, buscando aprofundar meus conhecimentos em desenvolvimento de sistemas, arquitetura de software e tecnologias aplicadas à saúde.
+Minha curiosidade pela **Engenharia de Software** começou antes da faculdade. Eu queria entender o que acontece entre um clique na tela e a resposta de um sistema. Hoje, uso o Vitalis para estudar esse caminho, da organização dos dados à maneira como eles aparecem para a equipe.
 
-Minha experiência na Enfermagem me proporciona uma perspectiva que considero fundamental para o desenvolvimento de soluções hospitalares. Tenho a oportunidade de compreender, de dentro do ambiente assistencial, as dificuldades, necessidades e expectativas das pessoas que utilizarão essas tecnologias.
-
-Quero levar essa experiência para cada sistema que desenvolver, pensando cuidadosamente em quem estará do outro lado da tela, seja um profissional durante um plantão intenso, um paciente em um momento de vulnerabilidade ou um familiar em busca de informações e tranquilidade.
+O mapa de calor é um bom exemplo. Como mostrar a diferença entre um setor sem relatos e um setor com avaliação favorável? Essa pergunta reúne três temas que quero aprofundar na programação — **modelagem de dados, design de interfaces e acessibilidade**. Quero que o significado de cada indicador fique claro mesmo para quem não consegue distinguir as cores do mapa.
 
 <details>
 <summary><strong>Áreas de interesse</strong></summary>
