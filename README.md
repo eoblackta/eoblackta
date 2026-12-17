@@ -1,33 +1,69 @@
-<h1 align="center">Rychards Ferreira</h1>
-<p align="center"><strong>Acadêmico de Enfermagem · Estagiário na Unimed · Fundador do Vitalis</strong></p>
+🩺 Acadêmico de Enfermagem | 💻 Entusiasta da Engenharia de Software | 🚀 Fundador do Vitalis
+Sou estudante de Enfermagem, atualmente estagiário na Unimed e apaixonado por tecnologia, inovação e pelo potencial que o desenvolvimento de software possui para transformar a vida das pessoas.
+
+Desde muito cedo, meu sonho sempre esteve ligado ao universo da tecnologia, especialmente à Engenharia de Software. Sempre tive curiosidade em entender como os sistemas funcionam, como são construídos e, principalmente, como algumas linhas de código podem se transformar em soluções capazes de impactar milhares de vidas.
+
+Ao ingressar na área da saúde, descobri uma nova paixão, o cuidado com o próximo. Durante minha trajetória acadêmica e minhas experiências no ambiente hospitalar, comecei a enxergar oportunidades de unir esses dois mundos que tanto admiro.
+
+Vivenciar a rotina dos profissionais de saúde me permitiu compreender os desafios enfrentados diariamente pela equipe de enfermagem, desde a sobrecarga de trabalho e os processos burocráticos até a necessidade constante de garantir uma assistência segura, eficiente, individualizada e humanizada.
+
+Foi a partir dessa experiência que encontrei meu propósito profissional.
+🎯 Meu propósito
+Quero unir a Enfermagem à Engenharia de Software para desenvolver soluções tecnológicas que transformem a maneira como cuidamos das pessoas.
+
+Acredito que a tecnologia deve ser uma grande aliada dos profissionais de saúde, simplificando processos, reduzindo tarefas repetitivas e permitindo que a equipe de enfermagem tenha mais tempo para aquilo que considero essencial na profissão, estar presente, ouvir, acolher e cuidar.
+
+Também acredito que o paciente deve ser protagonista da própria jornada de cuidado. Por isso, um dos meus principais objetivos é desenvolver sistemas que proporcionem maior autonomia, independência, segurança e participação ativa do paciente durante todo o processo de assistência.
+
+Meu compromisso é construir tecnologias que aproximem profissionais e pacientes, tornando o ambiente hospitalar mais inteligente, acessível e humano.
+🚀 Vitalis — Tecnologia a serviço do cuidado
+Sou fundador do Vitalis, um projeto que nasceu do desejo de transformar experiências e necessidades reais da assistência hospitalar em soluções digitais.
+
+O Vitalis representa a união entre meus conhecimentos na área da saúde e minha paixão pelo desenvolvimento de software. Minha visão é construir um ecossistema tecnológico voltado à evolução da assistência de enfermagem, à segurança do paciente e à gestão inteligente dos riscos hospitalares.
+
+Entre os principais objetivos do projeto estão:
+- 🩺 Otimizar a rotina dos profissionais de enfermagem.
+- ❤️ Promover uma assistência mais humanizada e individualizada.
+- 🛡️ Contribuir para a segurança do paciente e a prevenção de eventos adversos.
+- 📊 Desenvolver ferramentas inteligentes de monitoramento e gestão de riscos.
+- 🤝 Fortalecer a comunicação entre pacientes e equipes assistenciais.
+- 🧑‍⚕️ Proporcionar maior autonomia e independência aos pacientes.
+- ⏳ Reduzir a sobrecarga burocrática dos profissionais de saúde.
+- 🧠 Explorar o potencial da inteligência artificial aplicada à saúde.
+- 🔐 Priorizar a privacidade, a segurança e a integridade das informações.
+- 🏥 Contribuir para a transformação digital das instituições de saúde.
+💻 Minha jornada na tecnologia
+Estou em constante aprendizado, buscando aprofundar meus conhecimentos em desenvolvimento de sistemas, arquitetura de software e tecnologias aplicadas à saúde.
+
+Minha experiência na Enfermagem me proporciona uma perspectiva que considero fundamental para o desenvolvimento de soluções hospitalares. Tenho a oportunidade de compreender, de dentro do ambiente assistencial, as dificuldades, necessidades e expectativas das pessoas que utilizarão essas tecnologias.
+
+Quero levar essa experiência para cada sistema que desenvolver, pensando cuidadosamente em quem estará do outro lado da tela, seja um profissional durante um plantão intenso, um paciente em um momento de vulnerabilidade ou um familiar em busca de informações e tranquilidade.
+📚 Áreas de interesse e desenvolvimento
+- Engenharia e Arquitetura de Software
+- Desenvolvimento Full Stack
+- Inteligência Artificial aplicada à Saúde
+- Informática em Enfermagem
+- Sistemas de Informação Hospitalar
+- Automação de Processos Assistenciais
+- Segurança da Informação
+- Experiência do Usuário (UI/UX)
+- Saúde Digital e HealthTech
+- Monitoramento de Pacientes em Tempo Real
+- Ciência e Análise de Dados em Saúde
+🌎 Minha visão de futuro
+Sonho em me tornar um profissional capaz de transitar entre a assistência de enfermagem e a engenharia de software, compreendendo tanto as necessidades clínicas quanto os desafios tecnológicos envolvidos na construção de sistemas de saúde de qualidade.
+
+Quero participar da construção de um futuro em que os profissionais de enfermagem tenham melhores condições de trabalho, os pacientes tenham mais autonomia sobre seus cuidados e as instituições de saúde disponham de ferramentas capazes de auxiliar na tomada de decisões seguras e responsáveis.
+
+Acredito em uma tecnologia construída com empatia, responsabilidade, ética e propósito. Uma tecnologia que respeite a individualidade de cada paciente e valorize o trabalho daqueles que dedicam suas vidas a cuidar de outras pessoas.
+
+Ainda estou construindo minha trajetória, aprendendo a cada experiência, enfrentando novos desafios e transformando ideias em projetos. Cada conhecimento adquirido na Enfermagem e cada nova habilidade desenvolvida na programação representam um passo em direção ao futuro que desejo construir.
+
+Meu maior sonho é que, um dia, algum sistema desenvolvido por mim possa ajudar um profissional a identificar um risco antecipadamente, proporcionar mais conforto a um paciente, facilitar uma decisão importante ou simplesmente permitir que um enfermeiro tenha alguns minutos a mais para oferecer atenção a quem precisa.
+
+Para mim, esse será um dos maiores significados de sucesso profissional.
+“A Enfermagem me ensinou a cuidar de vidas. A tecnologia me oferece a oportunidade de ampliar o alcance desse cuidado. Meu propósito é unir essas duas paixões para construir um futuro em que cada inovação represente mais tempo, mais segurança e mais humanidade para quem precisa de assistência.”
+
 <p align="center">
-  <img alt="Enfermagem" src="https://img.shields.io/badge/Enfermagem-0F766E?style=for-the-badge" />
-  <img alt="Engenharia de Software" src="https://img.shields.io/badge/Engenharia_de_Software-6436AA?style=for-the-badge" />
-  <img alt="Saúde Digital" src="https://img.shields.io/badge/Sa%C3%BAde_Digital-334155?style=for-the-badge" />
-</p>👋 Sobre mim
-Meu sonho de trabalhar com Engenharia de Software veio antes da faculdade de Enfermagem. Eu já sabia que queria criar sistemas. Foi durante a graduação, e hoje no meu estágio na Unimed, que comecei a entender para quem quero desenvolvê-los.
-
-Quando penso em uma ferramenta para a enfermagem, imagino dois momentos do mesmo plantão. De um lado, um profissional precisa encontrar uma informação importante enquanto atende a várias demandas. Do outro, um paciente quer saber o que vai acontecer em seguida e como pode participar do próprio cuidado.
-
-É nesse encontro que quero trabalhar. Quero criar sistemas que facilitem o dia a dia de quem cuida e deem a quem recebe esse cuidado mais autonomia para perguntar, decidir e comunicar o que precisa.
-🚀 Projeto em destaque
-<table>
-<tr><td>
-<h3>🩺 Vitalis</h3>
-<p><strong>Saúde digital · Autonomia do paciente · Gestão de riscos</strong></p>
-<p>Fundei o Vitalis a partir de uma pergunta que orienta as minhas escolhas de desenvolvimento. <strong>Como uma ferramenta digital pode dar à equipe de enfermagem mais tempo para ouvir o paciente?</strong></p>
-<p>Minha visão para o projeto é reunir informações que ajudem a equipe a reconhecer situações de risco, acompanhar solicitações e organizar prioridades. Para o paciente, quero tornar mais simples expressar uma necessidade e entender os próximos passos do cuidado.</p>
-<p>Um exemplo do que quero construir é uma forma de o paciente comunicar que precisa de ajuda e saber se a equipe já recebeu o pedido. Para quem está no plantão, a mesma ferramenta permitiria acompanhar o que ainda precisa de atenção.</p>
-</td></tr>
-</table>💻 O que quero aprender e aplicar
-Área de interesse	O que quero explorar no Vitalis
-Engenharia de Software	Como organizar o código para que o sistema possa evoluir com a rotina da equipe.
-Acessibilidade	Como criar telas que uma pessoa com dor, cansaço ou pouca familiaridade com tecnologia consiga usar.
-Informática em Enfermagem	Como apresentar as informações mais importantes na passagem de plantão.
-Privacidade	Como garantir que cada pessoa tenha acesso apenas às informações necessárias para sua função.
-🌱 Minha trajetória
-Estou construindo minha formação em Enfermagem enquanto aprofundo meu interesse pelo desenvolvimento de software. Quero trazer para o GitHub as perguntas que surgem nesse caminho, as soluções que eu experimentar e o que aprender com elas.
-
-Uma das coisas que mais me motiva é imaginar o que alguns minutos a mais podem significar durante um plantão. Para um paciente, pode ser a oportunidade de contar algo que o preocupa. Para o profissional, pode ser o tempo de sentar ao lado dele e escutar com atenção.
-
-É esse tempo que quero ajudar a devolver à enfermagem.
+  <strong>🩺 Enfermagem por vocação. 💻 Tecnologia por paixão. ❤️ Inovação por propósito.</strong>
+</p>
