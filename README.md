@@ -14,35 +14,57 @@ A ambulância no meu banner representa um sonho que quero realizar. **Quero pass
 
 ![Vitalis — Tecnologia em saúde](projeto.svg)
 
-Desenvolvo o **[Vitalis](https://vitalishealth.squareweb.app/)** para ajudar as equipes de enfermagem a acompanhar riscos e identificar quais setores precisam de atenção.
+### Saúde do trabalhador e segurança do paciente
 
-### Tela de acesso
+Na Enfermagem, a gente pergunta todos os dias como o paciente está. Criei o **[Vitalis](https://vitalishealth.squareweb.app/)** para abrir espaço para outra pergunta. **Como está quem cuida?**
 
-[![Página de login do Vitalis com acesso ao painel de gestão](vitalis.png)](https://vitalishealth.squareweb.app/)
+No Vitalis, enfermeiros e técnicos de enfermagem podem registrar como se sentem antes e depois do plantão, relatar dificuldades à gestão e acompanhar o que foi feito em resposta. Quero que quem vive o problema no dia a dia também tenha voz na avaliação da solução.
 
-### Mapa de calor hospitalar
+### Antes e depois do plantão
 
-![Mapa do painel Equipes e Setores com UTI e pronto atendimento destacados em vermelho](mapa.png)
+[![Tela de acesso do Vitalis com atalho para o painel de gestão](vitalis.png)](https://vitalishealth.squareweb.app/)
 
-Nesta tela, a **UTI (42,9%)** e o **pronto atendimento (40,0%)** aparecem na faixa crítica. O cinza indica setores sem equipe ou sem relatos. A falta de relatos não garante que o setor esteja livre de riscos.
+No **Termômetro do Plantão**, o profissional registra energia, estresse, satisfação e qualidade do sono na entrada. Na saída, registra fadiga no lugar do sono. Com os dois registros do mesmo plantão, pode comparar como variaram sua energia, seu estresse e sua satisfação. Se faltar a saída, a entrada continua salva e a resposta ausente não vira nota zero.
 
-**[Acessar o Vitalis ↗](https://vitalishealth.squareweb.app/)**
+### Do relato ao plano de ação
+
+Imagine uma técnica de enfermagem que não consegue fazer pausas no plantão noturno da UTI porque ninguém pode cobri-la. No Vitalis, ela pode acompanhar cada etapa do atendimento.
+
+1. **Relato** — A técnica descreve a dificuldade em *Minhas Solicitações* e conversa com a gestão pelo site.
+2. **Plano de ação** — A gestão registra como pretende organizar a cobertura das pausas, quem ficará responsável e qual é o prazo.
+3. **Retorno** — Depois que a gestão registra a execução das ações, a técnica pode confirmar se conseguiu fazer as pausas ou continuar a conversa se o problema persistir.
+
+O retorno da técnica conta o que mudou no plantão dela. Para saber se a medida funcionou para toda a equipe, a coordenação ainda precisa ouvir os demais profissionais e acompanhar a rotina dos turnos.
+
+### Mapa de calor por setor
+
+![Mapa de calor do Vitalis com a UTI e o pronto atendimento destacados em vermelho](mapa.png)
+
+Na imagem, a **UTI (42,9%)** e o **pronto atendimento (40,0%)** aparecem na faixa crítica do indicador de relatos. O cinza identifica setores sem equipe ou sem relatos. **A ausência de relatos não significa ausência de riscos.**
+
+A gestão e a enfermagem do trabalho podem consultar a participação da equipe, os fatores relatados e as tendências por turno para decidir onde investigar uma dificuldade. O índice de bem-estar reflete as respostas recebidas e exige cautela quando poucas pessoas participam.
 
 <details>
-<summary><strong>Conheça os objetivos do Vitalis</strong></summary>
+<summary><strong>Outro exemplo · Ergonomia no plantão</strong></summary>
 
-- 🩺 Otimizar a rotina dos profissionais de enfermagem.
-- ❤️ Promover uma assistência mais humanizada e individualizada.
-- 🛡️ Contribuir para a segurança do paciente e a prevenção de eventos adversos.
-- 📊 Desenvolver ferramentas inteligentes de monitoramento e gestão de riscos.
-- 🤝 Fortalecer a comunicação entre pacientes e equipes assistenciais.
-- 🧑‍⚕️ Proporcionar maior autonomia e independência aos pacientes.
-- ⏳ Reduzir a sobrecarga burocrática dos profissionais de saúde.
-- 🧠 Explorar o potencial da inteligência artificial aplicada à saúde.
-- 🔐 Priorizar a privacidade, a segurança e a integridade das informações.
-- 🏥 Contribuir para a transformação digital das instituições de saúde.
+Em uma situação fictícia, uma técnica relata dificuldade para reposicionar pacientes porque algumas camas não permitem ajustar a altura e faltam equipamentos de transferência. A coordenação pode registrar no plano o reparo das camas, a distribuição dos equipamentos e a organização de apoio nas mobilizações.
+
+Depois, a técnica pode informar se passou a contar com os recursos de que precisava. A equipe ainda precisa verificar as condições nos demais turnos e dar continuidade à avaliação ergonômica.
 
 </details>
+
+<details>
+<summary><strong>Saúde ocupacional e segurança do paciente</strong></summary>
+
+Os relatos sobre condições de trabalho podem ajudar a instituição a identificar questões para avaliar no Programa de Gerenciamento de Riscos (PGR), no contexto da NR-1. O plano de ação do Vitalis acompanha cada atendimento. A avaliação dos riscos e o inventário institucional continuam a cargo do serviço.
+
+Para situações como uma falha na identificação de um paciente, a categoria **Segurança do paciente** indica o Núcleo de Segurança do Paciente (NSP) como referência. A instituição mantém seus próprios procedimentos de análise e notificação.
+
+O Vitalis não faz diagnósticos nem substitui o acompanhamento de saúde ocupacional.
+
+</details>
+
+**[Acessar o Vitalis ↗](https://vitalishealth.squareweb.app/)**
 
 <a id="historia"></a>
 
